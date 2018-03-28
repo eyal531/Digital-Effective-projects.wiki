@@ -7,7 +7,7 @@ Our Projects:
 * [Digital Effective](https://www.digitaleffective.com/)
 * [Loans OFC](https://ofc.co.il/)
 * [Duplex](https://www.duplex.co.il/)
-* [FXF](https://www.fxg.co.il/)
+* [FXG](https://www.fxg.co.il/)
 * [Mfn](https://mfn.co.il/)
 * [Chandeliers](https://www.shandeliria.com/)
 * [Radiology Experts](https://radiology.expert/he/)
