@@ -12,6 +12,8 @@ Our Projects:
 * [Chandeliers](https://www.shandeliria.com/)
 * [Radiology Experts](https://radiology.expert/he/)
 * [Excel online school](https://www.excelent.co.il/)
+* [Jewelry](https://www.freshjewelry.org)
+* [Portugal passport](http://easynationality.com)
 
 
 
