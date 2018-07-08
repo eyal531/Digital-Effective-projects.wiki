@@ -13,7 +13,6 @@ Our Projects:
 * [Radiology Experts](https://radiology.expert/he/)
 * [Excel online school](https://www.excelent.co.il/)
 * [Jewelry](https://www.freshjewelry.org)
-* [Portugal passport](http://easynationality.com)
 * [Name ring](https://www.ournamejewelry.com)
 * [SkipperIT](https://skipperit.co.il)
 * [הנהלת חשבונות](https://hashavia.co.il)
