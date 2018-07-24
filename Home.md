@@ -20,7 +20,7 @@ Our Projects:
 https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7%9C%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D/)
 * [משאבי אנוש](https://www.liatlazar.co.il)
 * [ספקים מומלצים](https://www.liatlazar.co.il/review/)
-* [abhho xufr](https://2sugar.caregivers.org.il)
+* [שניים סוכר](https://2sugar.caregivers.org.il)
 * [עדכון כתובת חדשה](http://mavardira.co.il)
 
 
