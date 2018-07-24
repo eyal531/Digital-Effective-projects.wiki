@@ -22,6 +22,7 @@ https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7
 * [ספקים מומלצים](https://www.liatlazar.co.il/review/)
 * [שניים סוכר](https://2sugar.caregivers.org.il)
 * [עדכון כתובת חדשה](http://mavardira.co.il)
+* [עסק חברתי](https://minga.co.il)
 
 
 
