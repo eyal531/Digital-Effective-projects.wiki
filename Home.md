@@ -9,6 +9,7 @@ Our Projects:
 * [Loans OFC](https://ofc.co.il/)
 * [Duplex](https://www.duplex.co.il/)
 * [FXG](https://www.fxg.co.il/)
+* [קורס מסחר בשוק ההון](http://bursa-college.fxg.co.il/)
 * [Mfn](https://mfn.co.il/)
 * [Chandeliers](https://www.shandeliria.com/)
 * [Radiology Experts](https://radiology.expert/he/)
@@ -24,6 +25,7 @@ https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7
 * [שניים סוכר](https://2sugar.caregivers.org.il)
 * [עדכון כתובת חדשה](http://mavardira.co.il)
 * [עסק חברתי](https://minga.co.il)
+* [אוגר נתונים](https://www.sps-il.co.il)
 
 
 
