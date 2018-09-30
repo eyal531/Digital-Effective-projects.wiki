@@ -6,7 +6,7 @@ Our Projects:
 * [Mindfulness](https://mindbody.co.il/)
 * [סיפור קצר](https://gilsblog.co.il/)
 * [Digital Effective](https://www.digitaleffective.com/)
-* [Loans OFC](https://ofc.co.il/)
+* [חסכון במשכנתא](https://ofc.co.il/)
 * [Duplex](https://www.duplex.co.il/)
 * [FXG](https://www.fxg.co.il/)
 * [קורס מסחר בשוק ההון](http://bursa-college.fxg.co.il/)
