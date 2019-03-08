@@ -1,6 +1,7 @@
 Welcome to the Digital-Effective-projects wiki!
 
 Our Projects:
+* [להקת שירה בציבור](https://www.yeduim.co.il/)
 * [Sportivi](https://www.sportivi.co.il/)
 * [חוגים](https://www.sportivi.co.il)
 * [Mindfulness](https://mindbody.co.il/)
