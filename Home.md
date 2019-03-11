@@ -1,6 +1,8 @@
 Welcome to the Digital-Effective-projects wiki!
 
 Our Projects:
+
+* [datalogger](https://www.sps-il.co.il/%D7%90%D7%95%D7%92%D7%A8-%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%98%D7%9E%D7%A4%D7%A8%D7%98%D7%95%D7%A8%D7%94/)
 * [להקת שירה בציבור](https://www.yeduim.co.il/)
 * [Sportivi](https://www.sportivi.co.il/)
 * [חוגים](https://www.sportivi.co.il)
