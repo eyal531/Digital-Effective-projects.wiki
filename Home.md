@@ -18,10 +18,8 @@ Our Projects:
 * [Name ring](https://www.ournamejewelry.com)
 * [קורס אקסל למתקדמים](
 https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7%9C%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D/)
-* [משאבי אנוש](https://www.liatlazar.co.il)
-* [שניים סוכר](https://2sugar.caregivers.org.il)
 * [אוגר נתונים](https://www.sps-il.co.il)
-* [חדר כושר בהרצליה](https://pelegsgym.co.il)
+
 
 
 
