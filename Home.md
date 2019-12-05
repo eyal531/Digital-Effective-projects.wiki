@@ -19,6 +19,8 @@ Our Projects:
 * [קורס אקסל למתקדמים](
 https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7%9C%D7%9E%D7%AA%D7%A7%D7%93%D7%9E%D7%99%D7%9D/)
 * [אוגר נתונים](https://www.sps-il.co.il)
+* [מבחני לשכת עורכי הדין הכנה] (https://ortalraisman.co.il/)
+* [מיינדפולנס] (https://www.mindbody.co.il/)
 
 
 
