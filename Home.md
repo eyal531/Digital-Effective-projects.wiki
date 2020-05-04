@@ -19,6 +19,8 @@ https://www.excelent.co.il/%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%A7%D7%A1%D7%9C-%D7
 * [אוגר נתונים](https://www.sps-il.co.il)
 * [מבחני לשכת עורכי הדין הכנה](https://ortalraisman.co.il/)
 * [קורס סייבר](https://cyberpro-academy.co.il/)
+* [כלכלת המשפחה](https://https://www.talplus.co.il/)
+
 
 
 
