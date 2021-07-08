@@ -19,7 +19,7 @@ Our Projects:
 * [מהנדס חשמל](https://avishairash.co.il/)
 * [חדשות הצבא ותעשיות הצבאיות](https://www.israeldefense.co.il/)
 * [מרפאת כאב](https://www.sharapplus.co.il/services/%d7%9e%d7%a8%d7%a4%d7%90%d7%95%d7%aa-%d7%9b%d7%90%d7%91/)
-https://www.sharapplus.co.il/services/%d7%9e%d7%a8%d7%a4%d7%90%d7%95%d7%aa-%d7%9b%d7%90%d7%91/
+
 
 
 
