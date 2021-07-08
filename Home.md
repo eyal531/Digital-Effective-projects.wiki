@@ -1,9 +1,7 @@
 Welcome to the Digital-Effective-projects wiki!
 
 Our Projects:
-* [Gastric Balloon](https://spatzmedical.com/)
-* [data logger](https://www.sps-il.co.il/%D7%90%D7%95%D7%92%D7%A8-%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D-%D7%96%D7%A2%D7%96%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%98%D7%9E%D7%A4%D7%A8%D7%98%D7%95%D7%A8%D7%94/)
-* [להקת שירה בציבור](https://www.yeduim.co.il/)
+
 * [ספורטיבי](https://www.sportivi.co.il/)
 * [Sportivi](https://www.sportivi.co.il/)
 * [חוגים](https://www.sportivi.co.il)
@@ -14,10 +12,16 @@ Our Projects:
 * [FXG](https://www.fxg.co.il/)
 * [קורס מסחר בשוק ההון](http://bursa-college.fxg.co.il/)
 * [Chandeliers](https://www.shandeliria.com/)
-* [אוגר נתונים](https://www.sps-il.co.il)
 * [מבחני לשכת עורכי הדין הכנה](https://ortalraisman.co.il/)
-* [קורס סייבר](https://cyberpro-academy.co.il/)
-* [כלכלת המשפחה](https://www.talplus.co.il/)
+* [שווק דיגיטלי](https://digitaleffective.co.il/)
+* [מה שמעניין ברשת](https://netdex.co.il/)
+* [בניית אתרים בוורדפרס](https://do-vision.com/)
+* [מהנדס חשמל](https://avishairash.co.il/)
+* [חדשות הצבא ותעשיות הצבאיות](https://www.israeldefense.co.il/)
+* [מרפאת כאב](https://www.sharapplus.co.il/services/%d7%9e%d7%a8%d7%a4%d7%90%d7%95%d7%aa-%d7%9b%d7%90%d7%91/)
+https://www.sharapplus.co.il/services/%d7%9e%d7%a8%d7%a4%d7%90%d7%95%d7%aa-%d7%9b%d7%90%d7%91/
+
+
 
 
 
