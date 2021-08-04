@@ -24,6 +24,11 @@ Our Projects:
 * [פיתוח ועיצוב אתרי וורדפרס](https://do-vision.com/)
 * [נבדק ונמצא](https://netdex.co.il/)
 * [מזון נוזלי](https://www.yamonline.co.il/)
+* [השכרת אולם](https://www.jmc.org.il/)
+* [israel defence](https://www.israeldefense.co.il/)
+* [תכשיטים](https://freshjewelry.co.il/)
+
+
 
 
 
