@@ -9,8 +9,8 @@ Our Projects:
 * [סיפור קצר](https://gilsblog.co.il/)
 * [סטוריטלינג](https://gilsblog.co.il/%d7%a1%d7%98%d7%95%d7%a8%d7%99%d7%98%d7%9c%d7%99%d7%a0%d7%92/)
 * [Digital Effective](https://www.digitaleffective.com/)
-* [קורס מסחר בשוק ההון](http://bursa-college.fxg.co.il/)
 * [מבחני לשכת עורכי הדין הכנה](https://ortalraisman.co.il/)
+* [המאמנת](https://ortalraisman.co.il/)
 * [שווק דיגיטלי](https://digitaleffective.co.il/)
 * [מה שמעניין ברשת](https://netdex.co.il/)
 * [בניית אתרים בוורדפרס](https://do-vision.com/)
@@ -29,7 +29,8 @@ Our Projects:
 * [שרשרת תמונה](https://freshjewelry.co.il/)
 * [שיווק B2B](https://netdex.co.il/%d7%a9%d7%99%d7%95%d7%95%d7%a7-b2b/)
 * [שיווק B2C](https://netdex.co.il/%D7%9E%D7%A8%D7%A7%D7%98%D7%99%D7%A0%D7%92-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%99%D7%99%D7%A9%D7%9F/)
-* [IP delivery](https://ikomg.com/)
+* [IP delivery](https://ikomg.com/project/fiber-ip-delivery/)
+* [PLAYOUT MANAGEMENT](https://ikomg.com/project/playout-management/)
 
 
 
