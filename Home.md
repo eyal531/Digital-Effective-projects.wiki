@@ -2,6 +2,7 @@ Welcome to the Digital-Effective-projects wiki!
 
 Our Projects:
 
+* [היטל השבחה](https://www.harelvered.co.il/%d7%aa%d7%97%d7%95%d7%9e%d7%99-%d7%94%d7%aa%d7%9e%d7%97%d7%95%d7%aa-%d7%94%d7%9e%d7%a9%d7%a8%d7%93/%d7%94%d7%99%d7%98%d7%9c-%d7%94%d7%a9%d7%91%d7%97%d7%94/)
 * [ספורטיבי](https://www.sportivi.co.il/)
 * [Sportivi](https://www.sportivi.co.il/)
 * [חוגים](https://www.sportivi.co.il)
