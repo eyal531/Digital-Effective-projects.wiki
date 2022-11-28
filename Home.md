@@ -2,7 +2,8 @@ Welcome to the Digital-Effective-projects wiki!
 
 Our Projects:
 
-* [היטל השבחה](https://www.harelvered.co.il/%d7%aa%d7%97%d7%95%d7%9e%d7%99-%d7%94%d7%aa%d7%9e%d7%97%d7%95%d7%aa-%d7%94%d7%9e%d7%a9%d7%a8%d7%93/%d7%94%d7%99%d7%98%d7%9c-%d7%94%d7%a9%d7%91%d7%97%d7%94/)
+* [היטל השבחה](https://www.harelvered.co.il/%d7%aa%d7%97%d7%95%d7%9e%d7%99-%d7%94%d7%aa%d7%9e%d7%97%d7%95%d7%aa-%d7%94%d7%9e%d7%a9%d7%a8%d7%93/%d7%94%d7%99%d7%98%d7%9c-%d7%94%d7%a9%d7%91%d7%97%d7%94-%d7%9b%d7%9c-%d7%9e%d7%94-%d7%a9%d7%99%d7%a9-%d7%9c%d7%93%d7%a2%d7%aa/)
+* [שמאי מקרקעין](https://www.harelvered.co.il)
 * [בדיקה תרמוגרפית](https://avishairash.co.il/%d7%91%d7%93%d7%99%d7%a7%d7%94-%d7%aa%d7%a8%d7%9e%d7%95%d7%92%d7%a8%d7%a4%d7%99%d7%aa/)
 * [ספורטיבי](https://www.sportivi.co.il/)
 * [Sportivi](https://www.sportivi.co.il/)
