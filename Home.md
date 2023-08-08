@@ -21,7 +21,6 @@ Our Projects:
 * [תכשיטי זהב](https://goldjewelry.co.il/)
 * [מזון נוזלי](https://easyline.co.il/)
 * [תוספי תזונה לספורטאים](https://easyline.co.il/)
-* [השכרת אולם](https://www.jmc.org.il/)
 * [שרשרת תמונה](https://freshjewelry.co.il/product-category/%D7%A9%D7%A8%D7%A9%D7%A8%D7%90%D7%95%D7%AA+%D7%AA%D7%9B%D7%A9%D7%99%D7%98%D7%99-%D7%AA%D7%9E%D7%95%D7%A0%D7%94/)
 * [שרשרת מרכבה](https://freshjewelry.co.il/product/%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-%d7%9e%d7%a8%d7%9b%d7%91%d7%94-%d7%9e%d7%92%d7%9f-%d7%93%d7%95%d7%93-%d7%aa%d7%9c%d7%aa-%d7%9e%d7%99%d7%9e%d7%93/)
 * [שיווק B2B](https://netdex.co.il/%d7%a9%d7%99%d7%95%d7%95%d7%a7-b2b/)
