@@ -15,7 +15,6 @@ Our Projects:
 * [מה שמעניין ברשת](https://netdex.co.il/)
 * [מהנדס חשמל](https://avishairash.co.il/)
 * [שרשרת שם](https://ournamejewelry.co.il/product-category/%d7%a9%d7%a8%d7%a9%d7%a8%d7%90%d7%95%d7%aa-%d7%a9%d7%9d/)
-* [קורס סקיפרים](https://www.yamonline.co.il/)
 * [פיתוח ועיצוב אתרי וורדפרס](https://do-vision.com/)
 * [נבדק ונמצא](https://netdex.co.il/)
 * [תכשיטי זהב](https://goldjewelry.co.il/)
